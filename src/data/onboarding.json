@@ -1,0 +1,5 @@
+[
+  { "icon": "bulb", "title": "Learn something surprising", "body": "Short, accurate facts across science, space, history, nature and more, each with a clear explanation." },
+  { "icon": "book", "title": "Every fact has a source", "body": "Each card names where the fact comes from, such as NASA, NOAA, Britannica or the original study, so you can check it." },
+  { "icon": "calendar", "title": "A new fact every day", "body": "Open the app for today’s fact, or turn on an optional daily notification. Everything works offline and stays on your phone." }
+]

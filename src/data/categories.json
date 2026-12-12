@@ -1,0 +1,12 @@
+[
+  { "id": "science", "name": "Science", "icon": "flask", "color": "#0EA5E9" },
+  { "id": "space", "name": "Space", "icon": "planet", "color": "#6366F1" },
+  { "id": "body", "name": "Human Body", "icon": "body", "color": "#EF4444" },
+  { "id": "animals", "name": "Animals", "icon": "paw", "color": "#F59E0B" },
+  { "id": "history", "name": "History", "icon": "library", "color": "#A16207" },
+  { "id": "geography", "name": "Geography", "icon": "earth", "color": "#10B981" },
+  { "id": "technology", "name": "Technology", "icon": "hardware-chip", "color": "#0891B2" },
+  { "id": "psychology", "name": "Psychology", "icon": "bulb", "color": "#EC4899" },
+  { "id": "nature", "name": "Nature", "icon": "leaf", "color": "#22C55E" },
+  { "id": "records", "name": "World Records", "icon": "trophy", "color": "#7C3AED" }
+]
